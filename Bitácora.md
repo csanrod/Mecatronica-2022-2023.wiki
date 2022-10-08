@@ -38,6 +38,9 @@ void loop()
 }
 ```
 Y este fué el resultado:
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/servo.gif" alt="servo GIF" width="800"/>
+</p>
 
 Lo que sugiere una interfaz sencilla de uso, pero que habrá que calibrar para obtener los ángulos deseados.
 
