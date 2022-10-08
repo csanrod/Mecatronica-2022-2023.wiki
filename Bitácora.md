@@ -1,0 +1,45 @@
+## Introducción
+A la hora de pensar que proyecto final ibamos a realizar, tuvimos varias ideas que acabamos filtrando:
+- **Drone**, que descartamos por practicidad, dado que estimamos que podía desencadenar muchos inconvenientes en la parte del control.
+- **BB8**, nos pareció la mejor opción inicial, pero coincidimos en idea de proyecto con otro grupo, y creimos conveniente cambiar, dado que se trata de un proyecto creativo, y no nos gustaba la idea de hacer lo mismo que otras personas.
+- **Casco Iron Man**, pensamos que a nivel electrónico era el más sencillo de todos, pero la parte de diseño podía llegar a ser bastante compleja.
+
+De modo que al final la opción que escogimos fue hacer un **[BeerBot](https://github.com/csanrod/Mecatronica-Proyecto)**, que consiste en realizar un mecanismo capaz de servir cerveza de un botellín, en un vaso inclinado. Todo ello controlado a través de sensores y actuadores, que se gestionan mediante un microcontrolador del tipo arduino.
+
+Nos pareció la opción más equilibrada en cuanto a complejidad y completitud, por eso la escogimos. 
+
+## Servomotores
+Tras pensar que tipos de sensores y actuadores ibamos a necesitar, me dispuse a conocer el funcionamiento de los servomotores, cuya función en el mecanismo será **inclinar un determinado ángulo aquellos elementos que requieran un giro**. En este caso el vaso y el botellín.
+
+Para ello, empleé una herramienta de simulación llamada [TikerCad](https://www.tinkercad.com), donde realicé el siguiente programa de prueba para comprobar el funcionamiento de este actuador:
+
+```C++
+#include <Servo.h>
+const unsigned int PIN_SERVO = 7;
+Servo myservo;
+float pos;
+
+void setup() 
+{  
+  myservo.attach(PIN_SERVO);
+}
+
+void loop() 
+{  
+  // Ajustar valor
+  for (pos = 0; pos <= 90; pos += 0.5) {
+    myservo.write(pos);              
+    delay(5);                       
+  }
+  for (pos = 180; pos >= 0; pos -= 1) {
+    myservo.write(pos);              
+    delay(15);                       
+  }
+}
+```
+Y este fué el resultado:
+
+Lo que sugiere una interfaz sencilla de uso, pero que habrá que calibrar para obtener los ángulos deseados.
+
+Por otro lado, deberá tener la suficiente fuerza para poder girar los elementos del mecanismo:
+ToDo...
