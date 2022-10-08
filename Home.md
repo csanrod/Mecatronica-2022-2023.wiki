@@ -1,7 +1,7 @@
-Welcome to the Mecatronica-2022-2023 wiki!
+## INTRODUCCIÓN
 
-# Encabezado lvl 1 de mi wiki
+En este lugar, se describirá todo lo aprendido en el transcurso de la asignatura Mecatrónica.
 
-Esto es una prueba
-
-**Este txt está en negrita**
+Para ello, dividiré el contenido en dos páginas:
+- [Clases](), que contendrá un resumen de lo que se realice en cada clase de la asignatura.
+- [Bitácora](), donde se relatará los conocimientos adquiridos para realizar el proyecto final.
