@@ -1,5 +1,3 @@
-## INTRODUCCIÓN
-
 En este lugar, se describirá todo lo aprendido en el transcurso de la asignatura Mecatrónica.
 
 Para ello, dividiré el contenido en dos páginas:
