@@ -5,5 +5,8 @@ ToDo...
 Hemos introducido la herramienta de diseño 3D FreeCAD: 
 - Configuración de la GUI.
 - Movimiento sobre el entorno.
-- Vista ortogonal (diseño) VS vista en perspectiva (documentar)
-- Desentrañado de piezas
+- Vista ortogonal (diseño) VS vista en perspectiva (documentar).
+- Desentrañado de piezas.
+- Dimensiones de referencia.
+
+_*Ver directorio clases para los proyectos._
