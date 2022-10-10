@@ -2,4 +2,8 @@
 ToDo...
 
 ## Semana 10/10/22
-ToDo...
+Hemos introducido la herramienta de diseño 3D FreeCAD: 
+- Configuración de la GUI.
+- Movimiento sobre el entorno.
+- Vista ortogonal (diseño) VS vista en perspectiva (documentar)
+- Desentrañado de piezas
