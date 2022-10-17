@@ -26,5 +26,5 @@ _*Matemáticamente un motor por GDL._
 
 Una vez hecho el modelo alámbrico, lo siguiente es realizar una implementación mecánica. Recordar:
 - Engranajes, transmiten movimiento a distancia y permiten mover mas o menos según el tamaño del engranaje.
-- Diseño de eslabones, cuya geometría delimita el funcionamiento de la pinza. Cuanta más superficie de agarre mejor.
+- Diseño de eslabones, donde la geometría delimita el funcionamiento de la pinza, se debe tener en cuenat que cuanta más superficie de agarre haya, mejor.
 - Los paralelogramos, permiten mantener la orientación sobre ciertos ejes, muy útil para diseños de agarre genéricos.
