@@ -23,3 +23,6 @@ En esta clase, aplicamos los principios básicos para hacer cróquis:
 Abordamos el diseño de elementos tipo pinza. Una buena inspiración es buscar mecanismos naturales tales como una mano. Una vez diseñado, conviene pasarlo a 3D y generalizar el modelo (modelos alámbricos).
 
 _*Matemáticamente un motor por GDL*_
+
+Una vez hecho el modelo alámbrico, lo siguiente es realizar una implementación mecánica. Recordar:
+- Engranajes, transmiten movimiento a distancia y permiten mover mas o menos según el tamaño del engranaje.
