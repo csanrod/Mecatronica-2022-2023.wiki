@@ -20,6 +20,6 @@ En esta clase, aplicamos los principios básicos para hacer cróquis:
 
 ## Semana 17/10/22
 ### Clase 1
-Abordamos el diseño de elementos tipo pinza. Una buena inspiración es buscar mecanismos naturales tales como una mano. 
+Abordamos el diseño de elementos tipo pinza. Una buena inspiración es buscar mecanismos naturales tales como una mano. Una vez diseñado, conviene pasarlo a 3D y generalizar el modelo (modelos alámbricos).
 
-Una vez diseñado, conviene pasarlo a 3D y generalizar el modelo (modelos alámbricos).
+_*Matemáticamente un motor por GDL*_
