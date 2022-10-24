@@ -26,7 +26,7 @@ _*Matemáticamente un motor por GDL._
 
 Una vez hecho el modelo alámbrico, lo siguiente es realizar una implementación mecánica. Recordar:
 - Engranajes, transmiten movimiento a distancia y permiten mover mas o menos según el tamaño del engranaje.
-- Diseño de eslabones, donde la geometría delimita el funcionamiento de la pinza, se debe tener en cuenat que cuanta más superficie de agarre haya, mejor.
+- Diseño de eslabones, donde la geometría delimita el funcionamiento de la pinza, se debe tener en cuenta que cuanta más superficie de agarre haya, mejor.
 - Los paralelogramos, permiten mantener la orientación sobre ciertos ejes, muy útil para diseños de agarre genéricos.
 
 ### Clase 2
@@ -34,3 +34,10 @@ Dedicada a tiempo de proyecto, donde realizamos los primeros diseños realistas 
 
 ## Semana 24/10/22
 ### Clase 1
+_Recordatorio: Simetría quita grados de libertad, lo que nos permite reducir el número de motores necesarios para controlar la pieza._
+
+En esta clase repasamos el diseño del **MeArm**, un brazo robótico muy simple. Principios de diseño:
+- Para reducir el peso del brazo, se ponen todos los motores en la base.
+- Para reducir GDL, la pinza irá paralela al suelo.
+
+Esto añade complejidad mecánica pero el mecanismo es más eficiente.
