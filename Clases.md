@@ -41,3 +41,11 @@ En esta clase repasamos el diseño del **MeArm**, un brazo robótico muy simple.
 - Para reducir GDL, la pinza irá paralela al suelo.
 
 Esto añade complejidad mecánica pero el mecanismo es más eficiente. Con paralelogramos transmitimos el movimiento.
+
+Por otro lado, repasamos el modelo de **ruedas**:
+- Estándar, con 2 GDL (pivotaje y rotación).
+- Loca,típicamente como rueda de apoyo.
+- Omnidireccionales, recientes, permite movimiento en todos los ejes sin maniobrar.
+- Esférica.
+
+Para que se cumpla la estabilidad estática, el centro de gravedad debe caer dentro del polígono generado por los puntos de apoyo. Lo que por definición, un robot monorueda es matemáticamente inestable de forma estática, pero **NO** tiene porque ser inestable dinámicamente (requiere de un sistema de control).
