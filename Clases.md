@@ -40,4 +40,4 @@ En esta clase repasamos el diseño del **MeArm**, un brazo robótico muy simple.
 - Para reducir el peso del brazo, se ponen todos los motores en la base.
 - Para reducir GDL, la pinza irá paralela al suelo.
 
-Esto añade complejidad mecánica pero el mecanismo es más eficiente.
+Esto añade complejidad mecánica pero el mecanismo es más eficiente. Con paralelogramos transmitimos el movimiento.
