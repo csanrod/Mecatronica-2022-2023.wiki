@@ -30,7 +30,7 @@ Una vez hecho el modelo alámbrico, lo siguiente es realizar una implementación
 - Los paralelogramos, permiten mantener la orientación sobre ciertos ejes, muy útil para diseños de agarre genéricos.
 
 ### Clase 2
-Dedicada a tiempo de proyecto, donde realizamos los primeros diseños realistas de nuestro robot.
+Dedicada a tiempo de proyecto, donde realizamos los primeros diseños realistas de nuestro robot. Además, descubrimos los **plugins** para **FreeCad**, donde obtuvimos uno para diseñar piezas del tipo engranaje.
 
 ## Semana 24/10/22
 ### Clase 1
