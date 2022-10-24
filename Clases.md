@@ -28,3 +28,9 @@ Una vez hecho el modelo alámbrico, lo siguiente es realizar una implementación
 - Engranajes, transmiten movimiento a distancia y permiten mover mas o menos según el tamaño del engranaje.
 - Diseño de eslabones, donde la geometría delimita el funcionamiento de la pinza, se debe tener en cuenat que cuanta más superficie de agarre haya, mejor.
 - Los paralelogramos, permiten mantener la orientación sobre ciertos ejes, muy útil para diseños de agarre genéricos.
+
+### Clase 2
+Dedicada a tiempo de proyecto, donde realizamos los primeros diseños realistas de nuestro robot.
+
+## Semana 24/10/22
+### Clase 1
