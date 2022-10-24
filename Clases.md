@@ -49,3 +49,7 @@ Por otro lado, repasamos el modelo de **ruedas**:
 - Esférica.
 
 Para que se cumpla la estabilidad estática, el centro de gravedad debe caer dentro del polígono generado por los puntos de apoyo. Lo que por definición, un robot monorueda es matemáticamente inestable de forma estática, pero **NO** tiene porque ser inestable dinámicamente (requiere de un sistema de control).
+
+Tracción, mueve el patinete, dirección, orienta el patinete. Tracción diferencial, controla ambas cosas con la velocidad de giro de cada rueda.
+
+Servo de rotación continua, servos normales pero que rotan ilimitadamente, lo malo es que son lentos.
