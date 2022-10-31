@@ -53,3 +53,13 @@ Para que se cumpla la estabilidad estática, el centro de gravedad debe caer den
 Tracción, mueve el patinete, dirección, orienta el patinete. Tracción diferencial, controla ambas cosas con la velocidad de giro de cada rueda.
 
 Servo de rotación continua, servos normales pero que rotan ilimitadamente, lo malo es que son lentos.
+
+### Clase 2
+Introducimos las FPGAs, que son placas reprogramables. Básicamente permite modificar y crear circuitos lógicos en un chip integrado.
+
+Pusimos en funcionamiento la FPGA alhambra II y probamos a encender algunos leds para depurar.
+
+## Semana 31/10/22
+### Clase 1
+Continuamos con las FPGAs enfocado en el diseño digital de circuitos. 
+
