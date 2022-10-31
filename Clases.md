@@ -61,10 +61,9 @@ Pusimos en funcionamiento la FPGA alhambra II y probamos a encender algunos leds
 
 ## Semana 31/10/22
 ### Clase 1
-Continuamos con las FPGAs enfocado en el diseño digital de circuitos. Recordemos, las FPGAs contienen lo siguiente:
+Continuamos con las FPGAs enfocado en el diseño digital de circuitos. Recordemos, las FPGAs contienen los siguientes recursos que dependen del modelo:
 - Cables
 - Biestables
 - Puertas lógicas
 
-
-
+Para poder describir los circuitos, se emplean lenguajes tipo HDL. Nosotros emplearemos el software Icestudio, que nos permite programar las FPGAs.
