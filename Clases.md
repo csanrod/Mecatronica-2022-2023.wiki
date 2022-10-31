@@ -61,5 +61,10 @@ Pusimos en funcionamiento la FPGA alhambra II y probamos a encender algunos leds
 
 ## Semana 31/10/22
 ### Clase 1
-Continuamos con las FPGAs enfocado en el diseño digital de circuitos. 
+Continuamos con las FPGAs enfocado en el diseño digital de circuitos. Recordemos, las FPGAs contienen lo siguiente:
+- Cables
+- Biestables
+- Puertas lógicas
+
+
 
