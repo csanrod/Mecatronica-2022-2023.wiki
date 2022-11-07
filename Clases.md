@@ -80,3 +80,5 @@ Por eso, para ciertas aplicaciones donde la optimización y el tiempo son import
 Cuando defines parámetros puedes hacerlo en diversos formatos como, binario, hexadecimal ...etc. También podemos jugar con puertas lógicas como el NOT.
 
 Si trabajamos varios cables, podemos splitear para extraer la información de diseño, y podemos hacer un join, para juntar cables en un único bus. Físicamente, se dan todos los cables por separado.
+
+Esto, nos permite generar aplicaciones simples (videojuegos), por ejemplo, moviendo un pixel por 8 leds, de diferentes formas (pulsadores, MRU, ...etc).
