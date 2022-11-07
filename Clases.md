@@ -81,4 +81,6 @@ Cuando defines parámetros puedes hacerlo en diversos formatos como, binario, he
 
 Si trabajamos varios cables, podemos splitear para extraer la información de diseño, y podemos hacer un join, para juntar cables en un único bus. Físicamente, se dan todos los cables por separado.
 
-Esto, nos permite generar aplicaciones simples (videojuegos), por ejemplo, moviendo un pixel por 8 leds, de diferentes formas (pulsadores, MRU, ...etc).
+Esto, nos permite generar aplicaciones simples (videojuegos), por ejemplo, moviendo un pixel por 8 leds, de diferentes formas (pulsadores, MRU, ...etc). 
+
+Una buena forma de mejorar la precisión de la aplicación, es utilizar la técnica del subpixel, donde mapeamos en 8 bits las posiciones de un pixel, es decir, de 0 a 255.
