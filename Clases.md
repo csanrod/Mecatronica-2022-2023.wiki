@@ -68,6 +68,9 @@ Continuamos con las FPGAs enfocado en el diseño digital de circuitos. Recordemo
 
 Para poder describir los circuitos, se emplean lenguajes tipo HDL. Nosotros emplearemos el software Icestudio, que nos permite programar las FPGAs.
 
+### Clase 2
+Festivo...
+
 ## Semana 07/11/22
 ### Clase 1
 Seguimos con el diseño digital de circuitos en FPGA's usando la herramienta icestudio. Empezaremos iniciando un botón que va a ir conectado a un led. Descubrimos que la equivalencia en software es el doble de lenta si escalamos el problema a encender 2 leds (mejor usar arrays de leds y parámetros).
