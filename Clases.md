@@ -70,3 +70,4 @@ Para poder describir los circuitos, se emplean lenguajes tipo HDL. Nosotros empl
 
 ## Semana 07/11/22
 ### Clase 1
+Seguimos con el diseño digital de circuitos en FPGA's. Empezaremos iniciando un botón que va a ir conectado a un led.
