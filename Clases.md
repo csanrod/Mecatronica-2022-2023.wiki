@@ -67,3 +67,6 @@ Continuamos con las FPGAs enfocado en el diseño digital de circuitos. Recordemo
 - Puertas lógicas
 
 Para poder describir los circuitos, se emplean lenguajes tipo HDL. Nosotros emplearemos el software Icestudio, que nos permite programar las FPGAs.
+
+## Semana 07/11/22
+### Clase 1
