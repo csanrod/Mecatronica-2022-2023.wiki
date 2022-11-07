@@ -77,4 +77,6 @@ Seguimos con el diseño digital de circuitos en FPGA's usando la herramienta ice
 
 Por eso, para ciertas aplicaciones donde la optimización y el tiempo son importantes, realizar soluciones por hardware puede ser lo mejor.
 
-Cuando defines parámetros puedes hacerlo en diversos formatos como, binario, hexadecimal ...etc.
+Cuando defines parámetros puedes hacerlo en diversos formatos como, binario, hexadecimal ...etc. También podemos jugar con puertas lógicas como el NOT.
+
+Si trabajamos varios cables, podemos splitear para extraer la información de diseño, y podemos hacer un join, para juntar cables en un único bus. Físicamente, se dan todos los cables por separado.
