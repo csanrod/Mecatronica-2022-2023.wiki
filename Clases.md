@@ -70,4 +70,6 @@ Para poder describir los circuitos, se emplean lenguajes tipo HDL. Nosotros empl
 
 ## Semana 07/11/22
 ### Clase 1
-Seguimos con el diseño digital de circuitos en FPGA's. Empezaremos iniciando un botón que va a ir conectado a un led.
+Seguimos con el diseño digital de circuitos en FPGA's. Empezaremos iniciando un botón que va a ir conectado a un led. Descubrimos que la equivalencia en software es el doble de lenta si escalamos el problema a encender 2 leds.
+
+Por eso, para ciertas aplicaciones donde la optimización y el tiempo son importantes, realizar soluciones por hardware puede ser lo mejor. 
