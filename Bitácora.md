@@ -47,9 +47,9 @@ Fig 1. Funcionamiento del servo
 
 Lo que sugiere una interfaz sencilla de uso, pero que habrá que calibrar para obtener los ángulos deseados.
 
-Por otro lado, deberá tener la suficiente fuerza para poder girar los elementos del mecanismo:
+Por otro lado, deberá tener la suficiente fuerza para poder girar los elementos del mecanismo. Esto lo vemos en las especificaciones del motor, con el par de torsión que se expresa en kg/cm, es decir, para un par motor de 5 kg/cm, implica que a 1 cm puede levantar 5kg, a 0.5 cm 10 kg, a 2 cm 2.5 kg, y así sucesivamente.
 
-ToDo...
+En este caso, no nos importa el consumo porque será un mecanismo que siempre estará conectado, por tanto no es un parámetro relevante, sin embargo, debe funcionar a 5V para ser compatible con nuestro microcontrolador Arduino.
 
 ## Diseños
 Dentro del proyecto, diseñé la parte de los soportes para el vaso, así como ayudé en el diseño del vaso, junto con mi compañero Benjamín.
