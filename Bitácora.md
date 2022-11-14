@@ -41,13 +41,41 @@ Y este fué el resultado:
 <p align="center">
 <img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/servo.gif" alt="servo GIF" width="800"/>
 </p>
+<p align="center">
+Fig 1. Funcionamiento del servo
+</p>
 
 Lo que sugiere una interfaz sencilla de uso, pero que habrá que calibrar para obtener los ángulos deseados.
 
 Por otro lado, deberá tener la suficiente fuerza para poder girar los elementos del mecanismo:
+
 ToDo...
 
 ## Diseños
 Dentro del proyecto, diseñé la parte de los soportes para el vaso, así como ayudé en el diseño del vaso, junto con mi compañero Benjamín.
 
-Para ello, empleé la herramienta **[FreeCad](https://www.freecadweb.org/)**, a través de la pestaña "Part Design", donde pude realizar sketches para luego extruirlos y generar la pieza deseada.
+Para ello, empleé la herramienta **[FreeCad](https://www.freecadweb.org/)**, a través de la pestaña "Part Design", donde pude realizar sketches, con el fin de extruirlos y generar las piezas deseadas.
+
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/complex_sketch.png" alt="sketches" width="500"/>
+</p>
+<p align="center">
+Fig 2.1 Sketch soporte del eje y soporte del servo
+</p>
+
+_*La figura de la derecha tiene 1 DoF porque quería que la altura del hueco para el servo, a efectos de diseño fuera visualizable de forma rápida._
+
+Y tras la extrusión, quedó lo siguiente:
+
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/complex_3D.png" alt="3D" width="500"/>
+</p>
+<p align="center">
+Fig 2.2 Extrusión soporte del eje y soporte del servo
+</p>
+
+Por último adapté el diseño a las medidas deseadas y agregué huecos para los enlaces de unas piezas con otras.
+
+ToDo...
+
+
