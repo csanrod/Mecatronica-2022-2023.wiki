@@ -94,7 +94,9 @@ En estos casos, hay que tener en cuenta cosas como los rebotes, que se soluciona
 ### Clase 1
 En este caso, iniciamos con el concepto de tiempo para nuestras FPGAs, con la señal CLK o señal de reloj del sistema, que se define como un pulso constante cuadrado, donde empleamos los ticks para generar funcionalidad.
 
-Esto nos permite, por ejemplo, crear contadores binarios mediante bloques en IceStudio.
+Esto nos permite, por ejemplo, crear contadores binarios (de eventos discretos) mediante bloques en IceStudio. Estos circuitos son generalmente usados con entradas como el RESET, que permite volver al estado inicial.
+
+Existen otro tipo de contadores que se llaman **contadores del sistema**, que cuentan a máxima velocidad los ciclos, sin esperar eventos.
 
 ### Clase 2
 Clase de prácticas para avanzar con el proyecto.
