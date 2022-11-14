@@ -46,3 +46,8 @@ Lo que sugiere una interfaz sencilla de uso, pero que habrá que calibrar para o
 
 Por otro lado, deberá tener la suficiente fuerza para poder girar los elementos del mecanismo:
 ToDo...
+
+## Diseños
+Dentro del proyecto, diseñé la parte de los soportes para el vaso, así como ayudé en el diseño del vaso, junto con mi compañero Benjamín.
+
+Para ello, empleé la herramienta **[FreeCad](https://www.freecadweb.org/)**, a través de la pestaña "Part Design", donde pude realizar sketches para luego extruirlos y generar la pieza deseada.
