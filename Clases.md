@@ -98,5 +98,7 @@ Esto nos permite, por ejemplo, crear contadores binarios (de eventos discretos) 
 
 Existen otro tipo de contadores que se llaman **contadores del sistema**, que cuentan a máxima velocidad los ciclos, sin esperar eventos.
 
+Con señales periódicas podemos cambiar el ciclo de trabajo, PWD, que se define dentro del ciclo como cuan rápido o lento dentro de su frecuencia se transmite la potencia.
+
 ### Clase 2
 Clase de prácticas para avanzar con el proyecto.
