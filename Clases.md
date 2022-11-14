@@ -89,3 +89,9 @@ Una buena forma de mejorar la precisión de la aplicación, es utilizar la técn
 Repasamos una serie de sensores binarios del tipo, switch, pulsador, ...etc. Además, hemos repasado el efecto de la frecuencia de una señal cuadrada en un zumbador, junto con un sensor infrarojo.
 
 En estos casos, hay que tener en cuenta cosas como los rebotes, que se solucionan de forma electrónica como con resistencias pull down, ademas de el tipo de lectura que nos interese, es decir, flancos, on/off, y problemas derivados que se solucionan con biestables y otro tipo de filtros que limpian la señal para evitar estados indeterminados.
+
+## Semana 14/11/22
+### Clase 1
+En este caso, iniciamos con el concepto de tiempo para nuestras FPGAs, con la señal CLK o señal de reloj del sistema, que se define como un pulso constante cuadrado, donde empleamos los ticks para generar funcionalidad.
+
+Esto nos permite, por ejemplo, crear contadores binarios mediante bloques en IceStudio.
