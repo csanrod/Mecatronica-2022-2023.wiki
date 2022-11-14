@@ -95,3 +95,6 @@ En estos casos, hay que tener en cuenta cosas como los rebotes, que se soluciona
 En este caso, iniciamos con el concepto de tiempo para nuestras FPGAs, con la señal CLK o señal de reloj del sistema, que se define como un pulso constante cuadrado, donde empleamos los ticks para generar funcionalidad.
 
 Esto nos permite, por ejemplo, crear contadores binarios mediante bloques en IceStudio.
+
+### Clase 2
+Clase de prácticas para avanzar con el proyecto.
