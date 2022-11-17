@@ -74,8 +74,22 @@ Y tras la extrusión, quedó lo siguiente:
 Fig 2.2 Extrusión soporte del eje y soporte del servo
 </p>
 
-Por último adapté el diseño a las medidas deseadas y agregué huecos para los enlaces de unas piezas con otras.
+Por último adapté el diseño a las medidas deseadas y agregué huecos para los enlaces de unas piezas con otras. 
 
-ToDo...
+Para ello, tuve que ajustarme al servo de la botella (que es mucho más potente, debido a que tiene que a acarrear el torque más fuerte del sistema), con dimensiones distintas a las del servo del vaso.
+
+Para los huecos de los tornillos, me apoyé en el siguiente [material](https://proyectoscad.com/blog/tabla-diametro-broca-para-rosca-metrica/), donde medí el diametro y el paso de los tornillos (M2x1.0) para estimar un buen dimensionado.
+
+Finalmente quedó así:
+
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/soporte_servo_botella.png" alt="Soporte final del servo de la botella" width="500"/>
+</p>
+<p align="center">
+Fig 2.3 Soporte final del servo de la botella
+</p>
+
+Por último descargué los ficheros en STL para poder llevarlos a imprimir.
+
 
 
