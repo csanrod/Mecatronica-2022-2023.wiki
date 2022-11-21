@@ -106,7 +106,10 @@ Clase de prácticas para avanzar con el proyecto.
 ## Semana 21/11/22
 ### Clase 1
 En la clase de hoy, vemos el apartado de comunicaciones, para transmitir datos entre dispositivos. Es importante saber:
-- Que dato se va a enviar
-- Cuando se va a transmitir
-- Hacia donde transmito
+- Que dato se va a enviar.
+- Cuando se va a transmitir (syncro, señales CLK).
+- Hacia donde transmito.
 
+Se usan registros para almacenar datos y permitir la transmisión. Para controlar la transmisión, se usan señales de validación.
+
+Existen protocolos de comunicación múltiple, como los sistema master-slave. Hay otros sistemas como TX/RX, I2C, ...etc.
