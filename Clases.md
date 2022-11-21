@@ -113,3 +113,4 @@ En la clase de hoy, vemos el apartado de comunicaciones, para transmitir datos e
 Se usan registros para almacenar datos y permitir la transmisión. Para controlar la transmisión, se usan señales de validación.
 
 Existen protocolos de comunicación múltiple, como los sistema master-slave. Hay otros sistemas como TX/RX, I2C, ...etc.
+
