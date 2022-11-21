@@ -102,3 +102,11 @@ Con señales periódicas podemos cambiar el ciclo de trabajo, PWD, que se define
 
 ### Clase 2
 Clase de prácticas para avanzar con el proyecto.
+
+## Semana 21/11/22
+### Clase 1
+En la clase de hoy, vemos el apartado de comunicaciones, para transmitir datos entre dispositivos. Es importante saber:
+- Que dato se va a enviar
+- Cuando se va a transmitir
+- Hacia donde transmito
+
