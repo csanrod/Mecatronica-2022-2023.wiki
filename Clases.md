@@ -114,3 +114,12 @@ Se usan registros para almacenar datos y permitir la transmisión. Para controla
 
 Existen protocolos de comunicación múltiple, como los sistema master-slave. Hay otros sistemas como TX/RX, I2C, ...etc.
 
+### Clase 2
+Continuamos la semana con teoría sobre señales digitales, donde vemos conceptos como PWM, donde modificamos el ciclo de trabajo o el ancho de pulso, para generar ciertos comportamientos, simulando señales analógicas.
+
+```
+T = 12Mhz / 50Hz = 12_000_000 Hz / 50 Hz = 240_000 Ciclos
+N = Bits del contador = math.ceil(math.log2(239_000)) = 18 bits
+W (ciclos) = P * T
+```
+
