@@ -117,9 +117,12 @@ Existen protocolos de comunicación múltiple, como los sistema master-slave. Ha
 ### Clase 2
 Continuamos la semana con teoría sobre señales digitales, donde vemos conceptos como PWM, donde modificamos el ciclo de trabajo o el ancho de pulso, para generar ciertos comportamientos, simulando señales analógicas.
 
+Si definimos T como el periodo, N el número de bits y W el ancho de pulsos, con P el ciclo de trabajo en %:
+
 ```
 T = 12Mhz / 50Hz = 12_000_000 Hz / 50 Hz = 240_000 Ciclos
 N = Bits del contador = math.ceil(math.log2(239_000)) = 18 bits
 W (ciclos) = P * T
 ```
 
+Usamos icestudio para programar la FPGA vía hardware, para aplicar estas operaciones, esto es extensible hasta a hacer funcionar servos o crear un siguelíneas.
