@@ -126,3 +126,9 @@ W (ciclos) = P * T
 ```
 
 Usamos icestudio para programar la FPGA vía hardware, para aplicar estas operaciones, esto es extensible hasta a hacer funcionar servos o crear un siguelíneas.
+
+## Semana 28/11/22
+### Clase 1
+La idea es conectar nuestro software con el hardware, a bajo nivel, con los mecanismos vistos para las FPGAs, en clases anteriores. Para ello, usaremos una aproximación de un RISC-V ultra básico, que nos permita realizar procesamiento de instrucciones sencillas.
+
+
