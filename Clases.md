@@ -131,4 +131,5 @@ Usamos icestudio para programar la FPGA vía hardware, para aplicar estas operac
 ### Clase 1
 La idea es conectar nuestro software con el hardware, a bajo nivel, con los mecanismos vistos para las FPGAs, en clases anteriores. Para ello, usaremos una aproximación de un RISC-V ultra básico, que nos permita realizar procesamiento de instrucciones sencillas.
 
+_*SOC: System On Chip_
 
