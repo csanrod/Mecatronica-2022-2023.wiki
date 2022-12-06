@@ -91,5 +91,27 @@ Fig 2.3 Soporte final del servo de la botella
 
 Por último descargué los ficheros en STL para poder llevarlos a imprimir.
 
+## Explicación del código
+En la parte del código, creí conveniente emplear una máquina de estados simple, donde según el estado, se desarrollasen unas u otras acciones. Para ello, definí el siguiente esquema, con la idea de poder extender la funcionalidad en posibles futuras mejoras:
 
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/state_machine.png" alt="State Machine" width="700"/>
+</p>
+<p align="center">
+Fig 3.1 Máquina de estados
+</p>
 
+Esta primera aproximación, el esquema nos dice lo siguiente:
+
+- **WAITING_BUTTON**, espera a que se pulse el botón que inicia el mecanismo.
+- **INIT_TO_POURING_G**, gira el vaso hasta el ángulo de servir.
+- **INIT_TO_POURING_B**, gira la botella hasta el ángulo de servir, sirviendo parte en el proceso.
+- **POURING**, acaba de servir el líquido deseado mediante un control temporal.
+- **GOING_HOME**, todos los elementos vuelven a la posición original.
+
+¡Bebida lista!
+
+_*Durante todo el proceso, el botón es robusto a pulsaciones accidentales que pudieran causar inconsistencias en el funcionamiento, por tanto, una vez se inicia el proceso, el botón es inútil._
+
+En cuanto al código, las partes relevantes son las siguientes:
+ToDo...
