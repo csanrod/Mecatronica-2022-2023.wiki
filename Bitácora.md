@@ -168,3 +168,9 @@ void pouring(unsigned long progress) {
 ```
 
 Donde **POURING_TIME** es una constante ajustada para mantener la bebida en posición de servir. Añadir leds, nos proporciona un método visual de poder depurar el funcionamiento de nuestro sistema para los distintos estados.
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/leds_upgrade.gif" alt="leds GIF" width="500"/>
+</p>
+<p align="center">
+Fig 3.2 Estados "pouring" y "going_home" con leds
+</p>
