@@ -113,5 +113,58 @@ Esta primera aproximación, el esquema nos dice lo siguiente:
 
 _*Durante todo el proceso, el botón es robusto a pulsaciones accidentales que pudieran causar inconsistencias en el funcionamiento, por tanto, una vez se inicia el proceso, el botón es inútil._
 
-En cuanto al código, las partes relevantes son las siguientes:
-ToDo...
+En cuanto al código, las máquina de estados se refleja de la siguiente manera:
+
+```C++
+void loop() {
+  
+  button_value = digitalRead(PIN_BUTTON);
+  check_button();    
+  
+  if (current_state != WAITING_BUTTON) {
+    unsigned long progress = millis() - move_start_time;
+    
+    switch (current_state){
+      case INIT_TO_POURING_G:
+        move_glass_to_pouring_pose(progress);
+        break;
+        
+      case INIT_TO_POURING_B:
+        move_bottle_to_pouring_pose(progress);
+        break;
+        
+      case POURING:
+        pouring(progress);
+        break;
+        
+      case GOING_HOME:
+        set_all_to_default(progress);        
+        break;      
+    }
+  }
+}
+```
+
+De esta forma, el control de la posición de los servos se realiza sin usar delays, lo que nos permite obtener un comportamiento más reactivo, además de añadir la posibilidad de extender la funcionalidad, ejecutando código en cada vuelta del bucle.
+
+### Primera mejora - Barra de progreso con leds
+La primera mejora implementada consta de 3 leds que se van encendiendo, conforme la bebida se va sirviendo. Esta funcionalidad se añade en el estado **POURING** con el siguiente código:
+
+```C++
+void pouring(unsigned long progress) {
+  if (progress >= POURING_TIME) {
+    current_state = GOING_HOME;
+    move_start_time = millis();
+  }
+
+  if (progress < (POURING_TIME/3)){
+    digitalWrite(redLed, HIGH);
+  } else if (progress < (POURING_TIME*(2/3))) {
+    digitalWrite(yellowLed , HIGH);
+  } else {
+    digitalWrite(greenLed , HIGH);
+  }
+}
+```
+
+Donde **POURING_TIME** es una constante ajustada para mantener la bebida en posición de servir. Añadir leds, nos proporciona un método visual de poder depurar el funcionamiento de nuestro sistema para los distintos estados.
