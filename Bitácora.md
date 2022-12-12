@@ -147,6 +147,13 @@ void loop() {
 
 De esta forma, el control de la posición de los servos se realiza sin usar delays, lo que nos permite obtener un comportamiento más reactivo, además de añadir la posibilidad de extender la funcionalidad, ejecutando código en cada vuelta del bucle.
 
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/leds_upgrade.gif" alt="leds GIF" width="500"/>
+</p>
+<p align="center">
+Fig 3.2 Estados "pouring" y "going_home" con leds
+</p>
+
 ### Primera mejora - Barra de progreso con leds
 La primera mejora implementada consta de 3 leds que se van encendiendo, conforme la bebida se va sirviendo. Esta funcionalidad se añade en el estado **POURING** con el siguiente código:
 
@@ -168,9 +175,62 @@ void pouring(unsigned long progress) {
 ```
 
 Donde **POURING_TIME** es una constante ajustada para mantener la bebida en posición de servir. Añadir leds, nos proporciona un método visual de poder depurar el funcionamiento de nuestro sistema para los distintos estados.
-<p align="center">
-<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/leds_upgrade.gif" alt="leds GIF" width="500"/>
-</p>
-<p align="center">
-Fig 3.2 Estados "pouring" y "going_home" con leds
-</p>
+
+gif leds...
+
+### Segunda mejora - Botón de emergencia
+Con idea de prepararnos para la demostración en real, pensamos que una buena idea sería idear un mecanismo de emergencia, por si se nos descontrolaba el líquido.
+
+Para ello implementé, mediante interrupciones en arduino, un botón que si se activa, deja de hacer cualquier acción para retornar rápidamente cada servo a su posición de inicio, en espera de resetear el programa para volver a iniciarlo.
+
+```C++
+enum secure_states {NORMAL,
+                    EMERGENCY};
+
+volatile int emergency_state;
+```
+
+Antes del setup, defino la variable **emergency_state**, que se encargará de verificar a cada vuelta del loop si ha sido pulsado el botón o no, y **secure_states**, que definen los estados posibles.
+
+```C++
+void setup() {
+  // ...
+
+  // Interrupt
+  pinMode(PIN_INTERR, INPUT_PULLUP);
+  attachInterrupt(digitalPinToInterrupt(PIN_INTERR), emergency_isr, CHANGE);
+  emergency_state = NORMAL;
+}
+```
+
+En el setup, inicializo la interrupción y establezco el estado como NORMAL.
+
+```C++
+void emergency_isr() {
+  emergency_state = EMERGENCY;
+}
+```
+
+La ISR, tan solo cambia el estado a EMERGENCY, si el botón es pulsado.
+
+``` C++
+void loop() {
+  if (emergency_state == EMERGENCY)
+    emergency();
+  else {
+    // ...
+    }
+  }
+}
+
+void emergency() {
+  servo_bottle.write(bottle_init_angle);
+  servo_glass.write(glass_init_angle);
+}
+```
+
+Por último, en el loop si el botón se pulsa, se mantiene el estado EMERGENCY, llamando a la función emergency() que retorna los servos a su posición de inicio, a máxima velocidad.
+
+A continuación una breve demostración:
+
+Gif de la demostración...
