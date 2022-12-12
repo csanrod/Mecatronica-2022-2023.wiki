@@ -164,9 +164,9 @@ void pouring(unsigned long progress) {
     move_start_time = millis();
   }
 
-  if (progress < (POURING_TIME/3)){
+  if (progress < 1666){
     digitalWrite(redLed, HIGH);
-  } else if (progress < (POURING_TIME*(2/3))) {
+  } else if (progress < 3333) {
     digitalWrite(yellowLed , HIGH);
   } else {
     digitalWrite(greenLed , HIGH);
