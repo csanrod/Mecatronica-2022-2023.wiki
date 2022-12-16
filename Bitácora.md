@@ -8,7 +8,7 @@ De modo que al final la opción que escogimos fue hacer un **[BeerBot](https://g
 
 Nos pareció la opción más equilibrada en cuanto a complejidad y completitud, por eso la escogimos. 
 
-## Servomotores
+## 1. Servomotores
 Tras pensar que tipos de sensores y actuadores ibamos a necesitar, me dispuse a conocer el funcionamiento de los servomotores, cuya función en el mecanismo será **inclinar un determinado ángulo aquellos elementos que requieran un giro**. En este caso el vaso y el botellín.
 
 Para ello, empleé una herramienta de simulación llamada [TikerCad](https://www.tinkercad.com), donde realicé el siguiente programa de prueba para comprobar el funcionamiento de este actuador:
@@ -51,7 +51,7 @@ Por otro lado, deberá tener la suficiente fuerza para poder girar los elementos
 
 En este caso, no nos importa el consumo porque será un mecanismo que siempre estará conectado, por tanto no es un parámetro relevante, sin embargo, debe funcionar a 5V para ser compatible con nuestro microcontrolador Arduino.
 
-## Diseños
+## 2. Diseños
 Dentro del proyecto, diseñé la parte de los soportes para el vaso, así como ayudé en el diseño del vaso, junto con mi compañero Benjamín.
 
 Para ello, empleé la herramienta **[FreeCad](https://www.freecadweb.org/)**, a través de la pestaña "Part Design", donde pude realizar sketches, con el fin de extruirlos y generar las piezas deseadas.
@@ -91,7 +91,26 @@ Fig 2.3 Soporte final del servo de la botella
 
 Por último descargué los ficheros en STL para poder llevarlos a imprimir.
 
-## Explicación del código
+### Re-visitando el diseño (tras pruebas en real)
+Avanzando en el proyecto y ya en las pruebas en real, nos topamos con el problema de que la botella temblaba en su movimiento, y pensamos que podía ser causado por forzar el mecanismo del servo que la controla, ya que la distribución del peso en la estructura no era adecuada.
+
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/temblor_botella.gif" alt="temblor gif" width="500"/>
+</p>
+<p align="center">
+Fig 2.4 Temblor mecanismo
+</p>
+
+Por ello, creimos conveniente agregar un apoyo que centralizase la carga y aliviase el trabajo del servo motor. En mi caso, tuve que diseñar la cubierta que conectaba el soporte de la botella, con el pilar que sostiene al eje, resultando lo siguiente:
+
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/recipiente_eje_botella.png" alt="Cubierta eje-soporte" width="500"/>
+</p>
+<p align="center">
+Fig 2.5 Diseño cubierta eje-soporte.
+</p>
+
+## 3. Explicación del código
 En la parte del código, creí conveniente emplear una máquina de estados simple, donde según el estado, se desarrollasen unas u otras acciones. Para ello, definí el siguiente esquema, con la idea de poder extender la funcionalidad en posibles futuras mejoras:
 
 <p align="center">
@@ -155,6 +174,11 @@ Fig 3.2 Estados "pouring" y "going_home" con leds
 </p>
 
 ### Primera mejora - Barra de progreso con leds
+
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/loading-bar.gif" alt="loading..." width="200"/>
+</p>
+
 La primera mejora implementada consta de 3 leds que se van encendiendo, conforme la bebida se va sirviendo. Esta funcionalidad se añade en el estado **POURING** con el siguiente código:
 
 ```C++
@@ -176,7 +200,12 @@ void pouring(unsigned long progress) {
 
 Donde **POURING_TIME** es una constante ajustada para mantener la bebida en posición de servir. Añadir leds, nos proporciona un método visual de poder depurar el funcionamiento de nuestro sistema para los distintos estados.
 
-gif leds...
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/leds_bar.gif" alt="Leds" width="400"/>
+</p>
+<p align="center">
+Fig 3.3 Barra de progreso leds.
+</p>
 
 ### Segunda mejora - Botón de emergencia
 Con idea de prepararnos para la demostración en real, pensamos que una buena idea sería idear un mecanismo de emergencia, por si se nos descontrolaba el líquido.
