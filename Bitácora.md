@@ -208,6 +208,10 @@ Fig 3.3 Barra de progreso leds.
 </p>
 
 ### Segunda mejora - Botón de emergencia
+<p align="center">
+<img src="https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/emergency_button.png" alt="Emergency button" width="200"/>
+</p>
+
 Con idea de prepararnos para la demostración en real, pensamos que una buena idea sería idear un mecanismo de emergencia, por si se nos descontrolaba el líquido.
 
 Para ello implementé, mediante interrupciones en arduino, un botón que si se activa, deja de hacer cualquier acción para retornar rápidamente cada servo a su posición de inicio, en espera de resetear el programa para volver a iniciarlo.
