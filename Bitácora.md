@@ -266,4 +266,4 @@ Por último, en el loop si el botón se pulsa, se mantiene el estado EMERGENCY, 
 
 A continuación una breve demostración:
 
-Gif de la demostración...
+[![IMAGE ALT TEXT](https://github.com/csanrod/Mecatronica-2022-2023/blob/main/res/beer_mini.png)](https://www.youtube.com/watch?v=du2LqOFzi6o "beerbot - emergency stop")
